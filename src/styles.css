@@ -1,1 +1,38 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+body {
+	background-color: #181a1b;
+	color: #f8f9fa;
+}
+
+.card {
+	background-color: #22283a;
+	color: #f8f9fa;
+	border: none;
+	box-shadow: 0 2px 8px rgba(33,40,58,0.2);
+}
+
+.badge-priority-high {
+	background-color: #ff4c4c;
+	color: #fff;
+}
+.badge-priority-medium {
+	background-color: #ffc107;
+	color: #22283a;
+}
+.badge-priority-low {
+	background-color: #4caf50;
+	color: #fff;
+}
+.badge-date {
+	background-color: #2196f3;
+	color: #fff;
+}
+.btn-primary {
+	background-color: #6c63ff;
+	border-color: #6c63ff;
+}
+.btn-success {
+	background-color: #00bfae;
+	border-color: #00bfae;
+}

@@ -1,42 +1,38 @@
-# TaskServiceApp
+# TaskService App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.5.
+TaskService App is an Angular application for managing daily tasks with a modern dark theme UI. Features include:
 
-## Development server
+- Add, view, and mark tasks as completed
+- Custom pipes for formatting due dates and highlighting overdue tasks
+- Custom directive for task appearance (priority and completed)
+- RxJS Observables for state management
+- Bootstrap 5 styling with vibrant colors and dark mode
 
-To start a local development server, run:
+## Getting Started
 
-```bash
-ng serve
-```
+1. Install dependencies:
+	```bash
+	npm install
+	```
+2. Start the development server:
+	```bash
+	npm start
+	```
+3. Open [http://localhost:4200](http://localhost:4200) in your browser.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Features
+- Add new tasks with description, due date, and priority
+- View tasks in a styled list
+- Mark tasks as completed
+- Visual priority badges and overdue highlighting
 
-## Code scaffolding
+## Tech Stack
+- Angular
+- RxJS
+- Bootstrap 5 (dark theme)
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
+## License
+MIT
 
 To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
 
